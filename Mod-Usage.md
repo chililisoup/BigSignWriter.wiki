@@ -10,7 +10,7 @@ Unwanted fonts and symbols packs may be hidden through the mod's config screen. 
 ### User Symbols
 Through the symbol menu in the sign edit screen, you are able to save the current sign's content as a custom symbol. Saved symbols are stored in `config/bigsignwriter/fonts/user_symbols.json`. To delete a symbol, you currently have to manually edit that file and remove the unwanted symbol's entry.
 
-Custom symbols must have a consistent width across all lines to be saved. You may type a space using an equivalent height font to quickly even out each line's width.
+Custom symbols must have a consistent width across all lines to be saved. Upon encountering an inconsistent width error, you may type a space using an equivalent height font to quickly even out each line's width.
 
 ## Troubleshooting
 Some resource packs may alter the characters used in the mod's fonts, causing them to break. Try disabling all resource packs, rejoining your world, then see if newly typed characters appear correctly.
