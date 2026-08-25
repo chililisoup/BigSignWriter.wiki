@@ -1,4 +1,4 @@
-[Home](https://github.com/chililisoup/BigSignWriter/wiki)
+[**Home**](https://github.com/chililisoup/BigSignWriter/wiki)
 
 **Mod Usage**
 
