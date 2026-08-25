@@ -9,7 +9,7 @@ Within the mod's config screen, you are able to create local copies of any of th
 
 There is no technical difference between fonts and symbol packs. Font files can define a set of characters and/or symbols, and will be displayed accordingly.
 
-## Character/Symbol (Glyph) Creation
+## Creating Characters/Symbols (Glyphs)
 Glyphs in the mod are composed of Unicode characters, such as this block character `█`, across multiple lines. Each Unicode character has a fixed integer width in-game. For example, that block character has a width of 9. A space has a width of 4, and this no-break space ` ` has a width of 5.
 
 Each line in your glyph should have characters whose widths all add up to the same number. This can be easily checked by attempting to save your character to your user symbols in the symbol menu, which will either save successfully or let you know where the lines' widths differ. That also serves as a quick way to copy your glyph into a working font file.
