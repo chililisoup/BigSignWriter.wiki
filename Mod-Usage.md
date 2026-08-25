@@ -1,4 +1,3 @@
-# Mod Usage
 Big Sign Writer is a client-side mod that adds onto vanilla Minecraft's sign edit screen. From there, the mod's fonts and symbol packs are easily accessible.
 
 The mod is highly configurable, with an in-game config screen accessible by default through the sign edit screen, or [Mod Menu](https://modrinth.com/mod/modmenu) on Fabric and NeoForge's mod list. The config file can also be found at `config/bigsignwriter/config.json` within the root Minecraft directory.
