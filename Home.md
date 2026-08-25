@@ -1,4 +1,4 @@
-# Big Sign Writer
+# Big Sign Writer 3.0
 
 Welcome to the BSW wiki!
 
